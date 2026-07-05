@@ -32,7 +32,8 @@
 2. Клонируйте репозиторий:
    ```bash
    git clone https://github.com/DanilD12/synchub-cloud-platform.git
-   Перейдите в папку проекта и выполните команду:
+   
+Перейдите в папку проекта и выполните команду:
    ```bash
    docker compose up --build
 Доступ к сервисам:
